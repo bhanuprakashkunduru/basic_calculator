@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="calc.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+  </head>
+ 
+  <body>
+    <div class="calculator">
+    <div class="container-fluid">
+      <div class="row">
+         <div class="col-12 text-center heading pt-5">
+          <h1>Basic Claculator</h1>
+         </div>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-12 text-center numberContainer">
+          <div>
+            <span id="inputExpression"></span>
+          </div>
+          <div>
+            <button id="btn-1" onclick="btn1()">1</button>
+            <button id="btn-2" onclick="btn2()">2</button>
+            <button id="btn-3" onclick="btn3()">3</button>
+          </div>
+          <div>
+            <button id="btn-4" onclick="btn4()">4</button>
+            <button id="btn-5" onclick="btn5()">5</button>
+            <button id="btn-6" onclick="btn6()">6</button>
+          </div>
+          <div>
+            <button id="btn-7" onclick="btn7()">7</button>
+            <button id="btn-8" onclick="btn8()">8</button>
+            <button id="btn-9" onclick="btn9()">9</button>
+          </div>
+          <div>
+            <button id="btn-Add" onclick="btnAdd()">+</button>
+            <button id="btn-0" onclick="btn0()">0</button>
+            <button  id="btn-Sub"onclick="btnSub()">-</button>
+          </div>
+          <div>
+            <button id="btn-Mul" onclick="btnMul()">*</button>
+            <button id="btn-Ans" onclick="btnAns()">=</button>
+            <button id="btn-Div" onclick="btnDiv()">/</button>
+          </div>
+          <div>
+            <button id="btn-OpenBrac" onclick="btnBracOpen()">(</button>
+            <button id="btn-Clear" onclick="btnClear()">AC</button>
+            <button id="btn-CloseBrac" onclick="btnBracClose()">)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+    <script src="calc.js"></script>
+  </body>
+</html>

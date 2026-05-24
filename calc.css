@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+
+.heading{
+    font-family:"Times of roman";
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+
+.numberContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color:#2d2d44;
+    background-color: rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.4);
+}
+
+button{
+    height: 40px;
+    width: 40px;
+    margin: 5px;
+    border-radius: 10px;
+    border-width: 1px;
+    background-color:#4f46e5;
+   
+}
+
+div{
+    margin: 5px;
+}
+
+span{
+    color: #ffffff;
+}
+
+.calculator{
+    background-color:#1e1e2f;
+    padding: 20px;
+}
